@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial,sans-serif;
+}
+body {
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 28px;
+}
+.expense-form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+.expense-form input,
+.expense-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 17px;
+}
+#add-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color:white;
+  border-radius: 6px;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+}
+#add-button:hover {
+  background-color: #555;
+}
+#total-expense {
+  text-align: center;
+  margin: 30px 0;
+  color: #333;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 20px;
+}
+th,
+td {
+  padding: 13px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background-color: #333;
+  color: white;
+}
+.table-container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 9px;
+}
+td button {
+  padding: 6px 12px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+td button:first-child {
+  background: blue;
+  color: white;
+}
+td button:last-child{
+  background: red;
+  color: white;
+}
+#search-input {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 20px auto;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+@media (max-width: 600px){
+  body {
+    padding: 10px;
+  }
+  .expense-form {
+    width: 100%;
+  }
+  table {
+    font-size: 14px;
+  }
+}
