@@ -1,6 +1,6 @@
 # Expense Tracker
 
-Live Demo: https://your-github-username.github.io/expense-tracker/
+Live Demo: https://kumari-ridhi.github.io/expense-tracker/
 
 ## Features
 - Add expenses
